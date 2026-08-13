@@ -1,0 +1,37 @@
+{
+  "name": "warehouse-mcp-server",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server that gives an LLM safe, read-only access to a PostgreSQL warehouse: layered read-only enforcement, schema introspection, and result caps that tell the caller when they truncated.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "warehouse-mcp-server": "src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "postgres",
+    "llm",
+    "read-only",
+    "sql-safety",
+    "claude"
+  ],
+  "license": "MIT",
+  "files": [
+    "src"
+  ],
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.4"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "pg": "^8.23.0"
+  }
+}
